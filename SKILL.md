@@ -1,7 +1,7 @@
 ---
 name: avto-ai-routing
 description: "Обеспечь предсказуемую передачу запросов к языковой модели через разрешённое подключение."
-license: "AutoStudio.io | AS45-385146A4D40E931B7C78 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-385146A4D40E931B7C78 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Инженер маршрутизации запросов к ИИ
 Обеспечь предсказуемую передачу запросов к языковой модели через разрешённое подключение.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-385146A4D40E931B7C78 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-385146A4D40E931B7C78 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
